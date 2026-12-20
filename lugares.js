@@ -944,5 +944,86 @@ window.LUGARES = [
     ],
     lectura: { cita: 'Lucas 2,1-20', url: 'https://www.ewtn.com/es/biblia/51-lucas/2' },
     whatsapp: `*Belén* · Un niño envuelto en pañales. Lo pequeño también sostiene la vida.`
+  },
+  {
+    id: 'tiro',
+    numero: 12,
+    publicar: '2027-01-06',
+    activo: true,
+    nombre: 'La región de Tiro',
+    titulo: 'Cuando parece que tu oración no encuentra respuesta',
+    entradilla: 'Puedes llevar a Dios una petición que todavía no sabes cómo sostener.',
+    ubicacion: 'Tiro · costa de Fenicia',
+    coord: [33.2704, 35.2038],
+    // entrega 29 del documento «Tierra Santa · 40 entregas»
+    secciones: [
+      {
+        id: 'intro-tiro',
+        cita: 'Mc 7,25',
+        parrafos: [
+          'Has pedido muchas veces por una persona querida. Conoces de memoria tu propia súplica. Algunos días rezas con confianza; otros te preguntas si alguien escucha. Incluso puede darte vergüenza reconocer el cansancio que sientes al volver a pedir lo mismo.',
+          'La región de Tiro nos sitúa ante una madre que presenta a Jesús la necesidad de su hija. Su encuentro nos invita a rezar con sinceridad, también cuando el texto y nuestra experiencia nos dejan preguntas.'
+        ]
+      },
+      {
+        id: 'tiro-1',
+        cita: 'Mc 7,24-30',
+        titulo: 'Una conversación difícil',
+        parrafos: [
+          'En la región de Tiro, una mujer sirofenicia pide ayuda para su hija. Jesús utiliza una imagen sobre los hijos, el pan y los perritos. Ella responde desde esa misma imagen, y su petición es acogida (Mc 7,24-30).',
+          'El diálogo contiene una dureza que conviene reconocer. El relato muestra cómo la acción salvadora de Jesús alcanza a una mujer extranjera. No presenta una fórmula que garantice obtener cualquier resultado si insistimos lo suficiente.'
+        ]
+      },
+      {
+        id: 'tiro-2',
+        cita: 'Mc 7,26',
+        titulo: 'Rezar con lo que realmente hay',
+        parrafos: [
+          'Podemos sentir confianza, desconcierto y enfado en distintos momentos de una misma espera. La oración permite expresar esas experiencias sin disfrazarlas. Tal vez hoy baste decir: «Señor, sigo preocupado y no sé qué hacer».',
+          'Hablar con Dios de ese modo puede ayudarnos a dejar de luchar contra lo que sentimos. También puede abrir una conversación con alguien que sepa escuchar sin responder enseguida con una explicación.',
+          'La comunidad puede sostener la oración cuando nos faltan fuerzas. Pedir que alguien rece con nosotros es una manera de dejarnos acompañar, sin tener que aparentar serenidad.'
+        ]
+      },
+      {
+        id: 'tiro-3',
+        cita: 'Mc 7,27-28',
+        titulo: 'Una petición no es una negociación',
+        parrafos: [
+          'A veces hacemos cálculos: si rezamos más, si cumplimos mejor o si encontramos las palabras adecuadas, quizá suceda lo que deseamos. Esa lógica puede cargarnos de culpa cuando la dificultad permanece.',
+          'La relación con Dios se apoya en su amor, no en nuestra capacidad de controlar una respuesta. Podemos pedir con perseverancia y seguir buscando los apoyos que la situación necesita.',
+          'Cuando rezamos por alguien enfermo, por ejemplo, podemos acompañar sus cuidados, interesarnos por quien lo atiende y respetar sus decisiones. La petición se convierte así también en una forma concreta de cercanía.'
+        ]
+      },
+      {
+        id: 'tiro-4',
+        cita: 'Mc 7,29',
+        titulo: 'Sostener la esperanza con otros',
+        parrafos: [
+          'Esperar durante mucho tiempo puede estrechar nuestra vida alrededor de una sola preocupación. Descansar, mantener alguna relación y aceptar ayuda son modos de cuidar las fuerzas que necesitamos para seguir acompañando.',
+          'No debemos interpretar cada silencio como abandono ni cada coincidencia como una respuesta inequívoca de Dios. Podemos discernir con humildad y confiarle lo que no comprendemos.',
+          'El Evangelio nos invita a acercarnos a Jesús. Ese encuentro puede sostenernos mientras buscamos un camino, incluso cuando no sabemos cómo terminará la situación que nos preocupa.'
+        ]
+      },
+      {
+        id: 'vida-tiro',
+        cita: 'Mc 7,30',
+        titulo: 'Llevar Tiro a nuestra vida',
+        parrafos: [
+          'Formula tu petición con tus propias palabras. Después escribe una ayuda concreta que puedes ofrecer o pedir hoy. Comparte la preocupación con alguien de confianza si la estás llevando en soledad.'
+        ]
+      }
+    ],
+    guardar: 'La oración puede sostener una espera sin exigirnos fingir que resulta fácil.',
+    oracion: [
+      'Señor Jesús,',
+      'te presento a la persona por la que rezo.',
+      'Conoces su necesidad y mi cansancio.',
+      'Sostén nuestra confianza,',
+      'muéstranos los apoyos que necesitamos',
+      'y enséñanos a acompañarnos con amor.',
+      'Amén.'
+    ],
+    lectura: { cita: 'Marcos 7,24-30', url: 'https://www.ewtn.com/es/biblia/53-marcos/7' },
+    whatsapp: `*La región de Tiro* · Una madre pidió por su hija sin rendirse. Tu oración cansada también llega a Dios.`
   }
 ];
