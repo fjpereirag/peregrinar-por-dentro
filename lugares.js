@@ -1025,5 +1025,93 @@ window.LUGARES = [
     ],
     lectura: { cita: 'Marcos 7,24-30', url: 'https://www.ewtn.com/es/biblia/53-marcos/7' },
     whatsapp: `*La región de Tiro* · Una madre pidió por su hija sin rendirse. Tu oración cansada también llega a Dios.`
+  },
+  {
+    id: 'jordan',
+    numero: 13,
+    publicar: '2027-01-10',
+    activo: true,
+    nombre: 'El Jordán',
+    titulo: 'Cuando sientes que tienes que ganarte el cariño de Dios',
+    entradilla: 'Tu relación con Dios puede comenzar por recibir su amor.',
+    ubicacion: 'Qasr al-Yahud · río Jordán, junto a Jericó',
+    coord: [31.8383, 35.5414],
+    // entrega 12 del documento «Tierra Santa · 40 entregas»
+    secciones: [
+      {
+        id: 'intro-jordan',
+        cita: 'Mc 1,11',
+        parrafos: [
+          'A veces vivimos como si tuviéramos que aprobar un examen continuo. Hacerlo todo bien, no molestar, ser útiles y evitar cualquier error.',
+          'Esa exigencia puede entrar también en nuestra manera de rezar. Nos acercamos a Dios presentando nuestros esfuerzos y escondiendo aquello que nos avergüenza.',
+          'El bautismo de Jesús en el Jordán nos invita a escuchar antes de hacer cuentas.'
+        ]
+      },
+      {
+        id: 'jordan-1',
+        cita: 'Mc 1,9-11',
+        titulo: 'Una voz que expresa amor',
+        parrafos: [
+          'Marcos narra que Jesús llegó desde Nazaret y fue bautizado por Juan en el Jordán. Al salir del agua, ve abrirse los cielos y al Espíritu descender sobre él como una paloma. Una voz del cielo lo reconoce como su Hijo amado (Mc 1,9-11).',
+          'El pasaje revela la identidad de Jesús y su relación con el Padre. Es desde ese encuentro desde donde contemplamos el comienzo de su misión.'
+        ]
+      },
+      {
+        id: 'jordan-2',
+        cita: 'Mc 1,11',
+        titulo: 'Acoger nuestra condición de hijos',
+        parrafos: [
+          'La filiación de Jesús es única. La fe cristiana enseña que, unidos a él por el bautismo, recibimos la gracia de ser hijos adoptivos de Dios.',
+          'Recordar nuestro bautismo puede ayudarnos a recuperar una relación de confianza. Podemos acercarnos al Padre con nuestra vida real, sin esperar a tener una historia perfecta.',
+          'La gracia se recibe. Nuestra respuesta se aprende y madura en el camino, con conversiones, preguntas y nuevos comienzos.',
+          'Esto no vuelve indiferentes nuestras acciones. Nos invita a responder al amor recibido con una vida que cuide a los demás.'
+        ]
+      },
+      {
+        id: 'jordan-3',
+        cita: 'Mc 1,10',
+        titulo: 'Cuando el afecto parece depender del rendimiento',
+        parrafos: [
+          'Muchas personas han aprendido a sentirse valiosas solo cuando cumplen las expectativas de otros.',
+          'Quizá esa experiencia haga difícil creer que pueden ser queridas cuando están cansadas, se equivocan o necesitan ayuda.',
+          'No basta con decirles que dejen de preocuparse. Necesitan relaciones en las que puedan experimentar respeto, paciencia y un cariño que no las humille.',
+          'También la comunidad cristiana está llamada a ofrecer ese trato. Una acogida concreta puede ayudar a comprender algo de lo que anunciamos cuando hablamos del amor de Dios.'
+        ]
+      },
+      {
+        id: 'jordan-4',
+        cita: 'Mc 1,9',
+        titulo: 'Recordar para vivir de otra manera',
+        parrafos: [
+          'El bautismo nos incorpora a una comunidad y nos llama a una vida nueva. Su recuerdo puede despertar preguntas sencillas: ¿cómo trato a quienes tengo cerca?, ¿a quién estoy dejando fuera?, ¿qué necesito cambiar?',
+          'Podemos hacer esas preguntas desde la esperanza. Reconocer una falta no cancela la posibilidad de pedir perdón y reparar.',
+          'Al hacer la señal de la cruz, podemos detenernos un instante y recordar a quién pertenece nuestra vida. Ese gesto cotidiano puede convertirse en una oración consciente.'
+        ]
+      },
+      {
+        id: 'vida-jordan',
+        cita: 'Mc 1,11',
+        titulo: 'Llevar el Jordán a nuestra vida',
+        parrafos: [
+          'Si conoces la fecha de tu bautismo, puedes recordarla con gratitud. Si no la sabes, puedes preguntar cuando tengas ocasión.',
+          'Hoy basta también con rezar despacio el padrenuestro. Detente al comenzar y permite que la palabra Padre tenga espacio.',
+          'Después, piensa en una manera concreta de tratar a alguien con la dignidad de un hermano.'
+        ]
+      }
+    ],
+    guardar: 'Puedes aprender a vivir desde el amor que Dios te ofrece.',
+    oracion: [
+      'Padre,',
+      'ayúdame a recibir tu amor',
+      'sin esconder mi fragilidad.',
+      'Que recuerde la gracia de mi bautismo',
+      'y aprenda a responder con una vida sincera.',
+      'Enséñame a mirar a los demás',
+      'con respeto y cariño,',
+      'como hermanos.',
+      'Amén.'
+    ],
+    lectura: { cita: 'Marcos 1,9-11. Para ampliar: Romanos 8,14-17', url: 'https://www.ewtn.com/es/biblia/53-marcos/1' },
+    whatsapp: `*El Jordán* · En el bautismo de Jesús, una voz lo llama Hijo amado. Tú también puedes empezar por recibir el amor de Dios.`
   }
 ];
