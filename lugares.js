@@ -1217,5 +1217,86 @@ window.LUGARES = [
     ],
     lectura: { cita: 'Juan 2,1-11', url: 'https://www.ewtn.com/es/biblia/43-juan/2' },
     whatsapp: `*Caná* · Se acabó el vino y María se dio cuenta. Puedes contarle a Jesús lo que se te está agotando.`
+  },
+  {
+    id: 'betsaida',
+    numero: 15,
+    publicar: '2027-01-24',
+    activo: true,
+    nombre: 'Betsaida',
+    titulo: 'Cuando necesitas tiempo para empezar a ver con claridad',
+    entradilla: 'Reconocer que todavía no lo ves claro puede ser un paso de verdad.',
+    ubicacion: 'Orilla norte del mar de Galilea · et-Tell y el-Araj',
+    coord: [32.8933, 35.6191],
+    // entrega 27 del documento «Tierra Santa · 40 entregas»
+    secciones: [
+      {
+        id: 'intro-betsaida',
+        cita: 'Mc 8,23',
+        parrafos: [
+          'A veces te preguntan si ya has tomado una decisión y solo puedes responder que sigues pensándolo. Has rezado, has conversado y conoces mejor la situación, pero aún quedan dudas. Te gustaría ofrecer una respuesta firme para dejar de sentirte inseguro.',
+          'Betsaida nos acerca a un encuentro en el que Jesús pregunta por lo que la persona realmente percibe. La sinceridad de la respuesta puede enseñarnos a respetar los procesos.'
+        ]
+      },
+      {
+        id: 'betsaida-1',
+        cita: 'Mc 8,22-26',
+        titulo: 'Una curación narrada por etapas',
+        parrafos: [
+          'Marcos cuenta que llevan a Jesús un hombre ciego en Betsaida. Jesús lo toma de la mano y lo conduce fuera de la aldea. Tras un primer gesto, le pregunta si ve algo. El hombre describe una visión todavía confusa. Jesús vuelve a imponerle las manos y entonces ve con claridad (Mc 8,22-26).',
+          'El evangelista narra un signo concreto de la acción de Jesús. Podemos meditarlo sin convertir sus etapas en una regla sobre cómo deben producirse todas las curaciones.'
+        ]
+      },
+      {
+        id: 'betsaida-2',
+        cita: 'Mc 8,24',
+        titulo: 'Decir dónde nos encontramos',
+        parrafos: [
+          'En una conversación importante podemos sentir la presión de aparentar seguridad. Quizá decimos que hemos entendido cuando necesitamos otra explicación. O afirmamos que todo está bien porque tememos preocupar a alguien.',
+          'Poner palabras a lo que falta ayuda a recibir un apoyo más adecuado. «Esto lo comprendo, pero esta otra parte todavía me cuesta» ofrece información valiosa a quien nos acompaña.',
+          'También en la oración podemos hablar así. Dios no necesita una versión mejorada de nuestra vida. Podemos presentarle la confusión, pedir luz y reconocer aquello que ya empezamos a comprender.'
+        ]
+      },
+      {
+        id: 'betsaida-3',
+        cita: 'Mc 8,25',
+        titulo: 'Dar tiempo sin abandonar el camino',
+        parrafos: [
+          'Algunas decisiones requieren información, conversación y una espera prudente. Otras se quedan detenidas porque nos asusta cualquier riesgo. Distinguir ambas situaciones suele resultar más fácil con ayuda.',
+          'Podemos concretar qué nos falta: escuchar otra opinión, conocer una consecuencia o hablar con la persona implicada. Después conviene fijar un momento para revisar la decisión, evitando dejarla pendiente indefinidamente.',
+          'El discernimiento cristiano busca un paso bueno y posible. No siempre alcanza una certeza completa sobre el futuro, pero puede ayudarnos a actuar con responsabilidad y libertad.'
+        ]
+      },
+      {
+        id: 'betsaida-4',
+        cita: 'Mc 8,23',
+        titulo: 'Respetar también el ritmo de otros',
+        parrafos: [
+          'Quien aprende algo nuevo necesita poder equivocarse y preguntar. Esto vale para la formación en la fe, para una responsabilidad en la parroquia o para una tarea cotidiana que se ha vuelto difícil.',
+          'Si acompañamos a alguien, podemos comprobar qué ha comprendido sin examinarlo ni avergonzarlo. Una explicación clara, repetida con paciencia, puede devolver confianza.',
+          'La lentitud de un proceso no permite medir el valor de la persona ni la calidad de su fe. Cada historia tiene circunstancias que merecen atención.'
+        ]
+      },
+      {
+        id: 'vida-betsaida',
+        cita: 'Mc 8,25',
+        titulo: 'Llevar Betsaida a nuestra vida',
+        parrafos: [
+          'Escribe qué ves claro de una situación y qué necesitas comprender mejor. Escoge una pregunta concreta y busca a alguien que pueda ayudarte a trabajarla esta semana.'
+        ]
+      }
+    ],
+    guardar: 'La claridad puede crecer cuando nos atrevemos a expresar lo que todavía no comprendemos.',
+    oracion: [
+      'Jesús,',
+      'toma de la mano mi incertidumbre.',
+      'Dame sinceridad para preguntar,',
+      'paciencia para aprender',
+      'y decisión para dar el siguiente paso.',
+      'Ayúdame a respetar el ritmo de quienes acompaño.',
+      'Amén.'
+    ],
+    lectura: { cita: 'Marcos 8,22-26', url: 'https://www.ewtn.com/es/biblia/53-marcos/8' },
+    whatsapp: `*Betsaida* · Jesús preguntó al ciego: «¿Ves algo?». Puedes decirle con sinceridad lo que todavía no ves claro.`
   }
 ];
