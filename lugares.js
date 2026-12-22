@@ -1298,5 +1298,98 @@ window.LUGARES = [
     ],
     lectura: { cita: 'Marcos 8,22-26', url: 'https://www.ewtn.com/es/biblia/53-marcos/8' },
     whatsapp: `*Betsaida* · Jesús preguntó al ciego: «¿Ves algo?». Puedes decirle con sinceridad lo que todavía no ves claro.`
+  },
+  {
+    id: 'cafarnaun',
+    numero: 16,
+    publicar: '2027-01-31',
+    activo: true,
+    nombre: 'Cafarnaún',
+    titulo: 'Cuando necesitas que otros te acerquen a Jesús',
+    entradilla: 'Hay días en los que la fe también consiste en dejarse ayudar.',
+    ubicacion: 'Casa de Pedro · Santuario franciscano de Cafarnaún, Galilea',
+    coord: [32.8807, 35.575],
+    // entrega 3 del documento «Tierra Santa · 40 entregas»
+    secciones: [
+      {
+        id: 'intro-cafarnaun',
+        cita: 'Mc 2,3',
+        parrafos: [
+          'Estás acostumbrado a ocuparte de los demás. Escuchar, resolver, acompañar, procurar que a nadie le falte nada.',
+          'Pero un día te faltan las fuerzas a ti.',
+          'Y entonces cuesta decirlo. Nos resulta más fácil ofrecer una mano que reconocer que necesitamos agarrarnos a ella.',
+          'En Cafarnaún, el Evangelio nos presenta a un hombre que llegó hasta Jesús sostenido por otros.'
+        ]
+      },
+      {
+        id: 'cafarnaun-1',
+        cita: 'Mc 2,1-12',
+        titulo: 'Cuatro personas y una puerta imposible',
+        parrafos: [
+          'Marcos cuenta que Jesús estaba en una casa de Cafarnaún. Se había reunido tanta gente que ya no quedaba sitio junto a la puerta.',
+          'Entonces llegaron cuatro personas llevando a un hombre paralítico. Como no podían acercarlo a Jesús entre la multitud, abrieron el techo y descolgaron la camilla.',
+          'El relato no recoge ninguna palabra del enfermo. Sí destaca algo hermoso: Jesús ve la fe de quienes llegan hasta él (Mc 2,1-12).',
+          'Aquel hombre no había hecho el camino solo.'
+        ]
+      },
+      {
+        id: 'cafarnaun-2',
+        cita: 'Mc 2,3',
+        titulo: 'También puedes ser quien necesita ayuda',
+        parrafos: [
+          'Tal vez nos guste imaginarnos entre quienes llevan la camilla: personas capaces de hacer algo por los demás.',
+          'Pero también podemos reconocernos en quien va sobre ella.',
+          'Hay momentos en los que necesitamos que alguien nos sostenga. Una enfermedad, una pérdida, el cansancio acumulado o una tristeza que nos cuesta explicar pueden dejarnos sin fuerzas.',
+          'Aceptar compañía puede ser una forma humilde y profunda de confiar.',
+          'Puedes decir: «Hoy necesito que me escuches». «¿Podrías acompañarme?». «Me cuesta rezar; reza conmigo».',
+          'Tu fragilidad también tiene sitio en la comunidad.'
+        ]
+      },
+      {
+        id: 'cafarnaun-3',
+        cita: 'Mc 2,4',
+        titulo: 'Una fe que busca cómo acercarse',
+        parrafos: [
+          'Aquellas cuatro personas encontraron un obstáculo y buscaron otra manera de llegar.',
+          'Su gesto nos invita a mirar cómo acompañamos. A veces, quien está sufriendo necesita algo muy concreto: que lo recojan para salir de casa, que le acerquen la compra, que se sienten a su lado o que sigan llamando cuando su situación se prolonga.',
+          'Conviene preguntarle qué necesita y escuchar su respuesta. Cada persona tiene su ritmo, su historia y su manera de recibir ayuda.',
+          'El amor se vuelve cercano cuando presta atención.'
+        ]
+      },
+      {
+        id: 'cafarnaun-4',
+        cita: 'Mc 2,5',
+        titulo: 'Jesús mira a la persona entera',
+        parrafos: [
+          'Antes de decirle que se levante, Jesús se dirige al hombre como a un hijo y le anuncia el perdón de sus pecados. El relato culmina con su curación y con el asombro de quienes lo ven salir.',
+          'Esta escena no permite atribuir una enfermedad a una culpa personal ni medir la fe de alguien por su recuperación. Nos invita a contemplar una salvación que alcanza a la persona entera.',
+          'Quien sufre es mucho más que su enfermedad. Tiene una historia, deseos, vínculos y una dignidad que permanece, incluso cuando necesita ayuda para casi todo.'
+        ]
+      },
+      {
+        id: 'vida-cafarnaun',
+        cita: 'Mc 2,12',
+        titulo: 'Llevar Cafarnaún a nuestra vida',
+        parrafos: [
+          'Hoy puedes preguntarte si hay alguien a quien necesitas pedir ayuda.',
+          'También puedes pensar en una persona que lleva tiempo encontrando obstáculos para participar en la vida de tu comunidad. Quizá una llamada permita descubrir qué le facilitaría volver a sentirse parte de ella.',
+          'A veces, el primer paso hacia el encuentro con Jesús se da sobre los hombros de otros.'
+        ]
+      }
+    ],
+    guardar: 'Dejarte cuidar también es una manera de confiar.',
+    oracion: [
+      'Señor Jesús,',
+      'gracias por quienes me sostienen',
+      'cuando me faltan las fuerzas.',
+      'Ayúdame a pedir ayuda sin vergüenza',
+      'y a recibirla con gratitud.',
+      'Dame sensibilidad para acompañar',
+      'sin imponer mi paso,',
+      'y para recordar a quien se ha quedado solo.',
+      'Amén.'
+    ],
+    lectura: { cita: 'Marcos 2,1-12', url: 'https://www.ewtn.com/es/biblia/53-marcos/2' },
+    whatsapp: `*Cafarnaún* · Cuatro amigos llevaron al paralítico hasta Jesús. Dejarte cuidar también es una manera de confiar.`
   }
 ];
