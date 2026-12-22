@@ -1472,5 +1472,86 @@ window.LUGARES = [
     ],
     lectura: { cita: 'Marcos 5,1-20', url: 'https://www.ewtn.com/es/biblia/53-marcos/5' },
     whatsapp: `*La región de los gerasenos* · Jesús devolvió al hombre a los suyos. Nuestras comunidades pueden ser un lugar donde sea posible volver.`
+  },
+  {
+    id: 'desierto',
+    numero: 18,
+    publicar: '2027-02-14',
+    activo: true,
+    nombre: 'El desierto de Judea',
+    titulo: 'Cuando una salida fácil te aleja de lo que de verdad importa',
+    entradilla: 'Antes de decidir con prisa, puedes detenerte a escuchar.',
+    ubicacion: 'Desierto de Judea · monte de la Cuarentena, junto a Jericó',
+    coord: [31.8714, 35.4339],
+    // entrega 16 del documento «Tierra Santa · 40 entregas»
+    secciones: [
+      {
+        id: 'intro-desierto',
+        cita: 'Mt 4,1',
+        parrafos: [
+          'Hay momentos en los que estamos cansados de esperar. Queremos resolver una tensión, evitar una conversación o recuperar cuanto antes la sensación de control. Entonces una salida rápida parece especialmente atractiva, aunque sepamos que dejará una herida.',
+          'Puede ser una mentira pequeña, una promesa que no pensamos cumplir o una decisión tomada solo para quedar bien. El desierto nos invita a reconocer esas voces y a distinguir hacia dónde nos llevan.'
+        ]
+      },
+      {
+        id: 'desierto-1',
+        cita: 'Mt 4,1-11',
+        titulo: 'Jesús afronta la tentación',
+        parrafos: [
+          'El desierto de Judea nos ayuda a evocar el relato de las tentaciones. Mateo dice que Jesús fue llevado por el Espíritu al desierto, pero no precisa el punto geográfico. Allí, después de ayunar, afronta propuestas relacionadas con el alimento, la prueba espectacular y el poder. Jesús responde desde la Escritura y permanece fiel al Padre (Mt 4,1-11).',
+          'Podemos contemplar su fidelidad y pedir aprender de ella en nuestras propias decisiones.'
+        ]
+      },
+      {
+        id: 'desierto-2',
+        cita: 'Mt 4,2',
+        titulo: 'Tener una necesidad no es una culpa',
+        parrafos: [
+          'El hambre, el cansancio, el deseo de afecto o la necesidad de seguridad forman parte de nuestra vida. No tenemos que negarlos para acercarnos a Dios. Precisamente porque son importantes, merecen una respuesta que cuide de nosotros y de los demás.',
+          'Cuando estamos agotados resulta más difícil valorar las consecuencias. Descansar, comer con calma, pedir compañía o aplazar una discusión puede ayudarnos a decidir mejor. La vida espiritual también necesita atención a nuestra realidad concreta.',
+          'No todas las decisiones admiten espera, pero muchas mejoran cuando dejamos de tomarlas en medio de la agitación.'
+        ]
+      },
+      {
+        id: 'desierto-3',
+        cita: 'Mt 4,8-9',
+        titulo: 'Examinar la promesa del atajo',
+        parrafos: [
+          'Hay propuestas que parecen decirnos: «Con esto no volverás a tener miedo» o «Si consigues que te admiren, todo irá bien». Conviene preguntar qué esconden y qué precio nos piden pagar.',
+          '¿Esta decisión exige mentir? ¿Me lleva a tratar a alguien como un instrumento? ¿Necesito ocultarla porque perjudica a otra persona? ¿Estoy confundiendo tener razón con tener derecho a herir?',
+          'Estas preguntas no resuelven todo, pero pueden devolvernos libertad. También ayuda conversar con alguien prudente que no se limite a decirnos lo que deseamos escuchar.'
+        ]
+      },
+      {
+        id: 'desierto-4',
+        cita: 'Mt 4,4',
+        titulo: 'La Palabra acompaña el discernimiento',
+        parrafos: [
+          'Leer el Evangelio con regularidad va formando nuestra mirada. Nos recuerda cómo trata Jesús a las personas y qué lugar concede a la verdad, la misericordia y el servicio.',
+          'No se trata de abrir la Biblia al azar para obtener una orden inmediata. Podemos leer un pasaje en su contexto, rezarlo y contrastar nuestra decisión con el amor a Dios y al prójimo. La comunidad y el acompañamiento espiritual pueden ayudarnos cuando no vemos claro.',
+          'Si ya nos hemos equivocado, todavía podemos reconocerlo, reparar lo posible y volver a empezar. La fidelidad también crece mediante esos regresos humildes.'
+        ]
+      },
+      {
+        id: 'vida-desierto',
+        cita: 'Mt 4,10',
+        titulo: 'Llevar el desierto a nuestra vida',
+        parrafos: [
+          'Antes de una decisión pendiente, escribe qué buscas y qué consecuencias podría tener. Dedica unos minutos al Evangelio y pide consejo si lo necesitas. Elige un paso que puedas sostener con verdad.'
+        ]
+      }
+    ],
+    guardar: 'Una pausa sincera puede devolver libertad a una decisión.',
+    oracion: [
+      'Jesús,',
+      'acompaña mis decisiones.',
+      'Ayúdame a reconocer mis necesidades,',
+      'a escuchar tu Palabra',
+      'y a elegir sin engañarme.',
+      'Cuando tropiece, dame humildad para volver.',
+      'Amén.'
+    ],
+    lectura: { cita: 'Mateo 4,1-11', url: 'https://www.ewtn.com/es/biblia/52-mateo/4' },
+    whatsapp: `*El desierto de Judea* · Jesús no tomó atajos. Antes de decidir con prisa, puedes detenerte a escuchar.`
   }
 ];
