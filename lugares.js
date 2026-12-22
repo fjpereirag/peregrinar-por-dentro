@@ -1391,5 +1391,86 @@ window.LUGARES = [
     ],
     lectura: { cita: 'Marcos 2,1-12', url: 'https://www.ewtn.com/es/biblia/53-marcos/2' },
     whatsapp: `*Cafarnaún* · Cuatro amigos llevaron al paralítico hasta Jesús. Dejarte cuidar también es una manera de confiar.`
+  },
+  {
+    id: 'gerasenos',
+    numero: 17,
+    publicar: '2027-02-07',
+    activo: true,
+    nombre: 'La región de los gerasenos',
+    titulo: 'Cuando deseas recuperar tu lugar entre los demás',
+    entradilla: 'Tu historia puede contener un comienzo que otros todavía no saben reconocer.',
+    ubicacion: 'Kursi (Gergesa) · orilla oriental del mar de Galilea',
+    coord: [32.8261, 35.6504],
+    // entrega 28 del documento «Tierra Santa · 40 entregas»
+    secciones: [
+      {
+        id: 'intro-gerasenos',
+        cita: 'Mc 5,15',
+        parrafos: [
+          'Después de una etapa difícil, volver a encontrarte con los demás puede dar miedo. Tal vez recuerdan solo tu crisis, un error o el momento en que dejaste de participar. Tú también dudas de cómo presentarte y de si habrá espacio para volver.',
+          'El relato situado en la región de los gerasenos nos invita a contemplar a Jesús devolviendo libertad y a pensar cómo nuestras comunidades pueden acompañar un regreso.'
+        ]
+      },
+      {
+        id: 'gerasenos-1',
+        cita: 'Mc 5,1-20',
+        titulo: 'Un hombre vuelve a relacionarse',
+        parrafos: [
+          'Marcos describe a un hombre que vive apartado, entre sepulcros, atormentado por un espíritu impuro. Después de encontrarse con Jesús, aparece sentado, vestido y en su sano juicio. Quiere acompañarlo, pero Jesús lo envía a los suyos para contar la misericordia recibida (Mc 5,1-20).',
+          'El pasaje utiliza el lenguaje de la posesión y la liberación. No corresponde convertirlo en un diagnóstico actual ni identificar las enfermedades mentales con una posesión.'
+        ]
+      },
+      {
+        id: 'gerasenos-2',
+        cita: 'Mc 5,19',
+        titulo: 'Recuperar vínculos requiere cuidado',
+        parrafos: [
+          'El aislamiento puede tener causas muy distintas. Una enfermedad, una pérdida, un conflicto o una situación de exclusión pueden alejarnos de actividades y relaciones que antes formaban parte de nuestra vida.',
+          'Regresar suele requerir algo más que una invitación general. Puede ayudar que alguien nos reciba, explique lo que ha cambiado y pregunte qué necesitamos para participar. Una responsabilidad pequeña, elegida libremente, puede facilitar ese primer paso.',
+          'Cuando hay necesidades de salud o de apoyo especializado, la cercanía de la comunidad puede acompañar esos cuidados. La oración y la ayuda profesional tienen funciones diferentes y pueden convivir.'
+        ]
+      },
+      {
+        id: 'gerasenos-3',
+        cita: 'Mc 5,15',
+        titulo: 'Dejar de presentar a alguien por su dificultad',
+        parrafos: [
+          'Las palabras con las que recibimos a una persona influyen en el lugar que le ofrecemos. Si siempre recordamos su crisis, quizá no dejamos espacio para conocer cómo está hoy.',
+          'Podemos interesarnos por sus gustos, proyectos y decisiones. También respetar lo que quiera mantener en privado. Nadie tiene que contar públicamente su sufrimiento para merecer acogida.',
+          'Si hubo un daño real, recuperar relaciones puede exigir reparación, acuerdos y tiempo. La acogida puede ser prudente y mantener límites claros. Lo importante es no confundir una situación concreta con una condena definitiva de toda la persona.'
+        ]
+      },
+      {
+        id: 'gerasenos-4',
+        cita: 'Mc 5,20',
+        titulo: 'Una vida que puede aportar',
+        parrafos: [
+          'En el relato, Jesús confía al hombre una tarea entre los suyos. Esta escena nos permite preguntarnos si vemos únicamente las necesidades de alguien o también lo que puede ofrecer.',
+          'Escuchar una opinión, invitar a colaborar y aceptar que una persona tenga iniciativa son maneras de reconocer su lugar. La participación nace de una relación entre iguales en dignidad, aunque cada uno necesite apoyos distintos.',
+          'También podemos recibir nosotros esa invitación. Nuestra experiencia difícil no borra todo lo que sabemos ni nuestra capacidad de querer y ser queridos.'
+        ]
+      },
+      {
+        id: 'vida-gerasenos',
+        cita: 'Mc 5,19',
+        titulo: 'Llevar esta región a nuestra vida',
+        parrafos: [
+          'Piensa en alguien que haya dejado de participar en tu comunidad. Acércate sin exigir explicaciones. Pregunta si desea retomar algún contacto y qué facilitaría ese paso.'
+        ]
+      }
+    ],
+    guardar: 'Acoger también significa dejar espacio para la vida que está empezando de nuevo.',
+    oracion: [
+      'Jesús misericordioso,',
+      'acompaña a quienes viven aislados.',
+      'Enséñanos a acoger sin etiquetas,',
+      'a respetar cada historia',
+      'y a reconocer los dones de todos.',
+      'Danos comunidades donde sea posible volver.',
+      'Amén.'
+    ],
+    lectura: { cita: 'Marcos 5,1-20', url: 'https://www.ewtn.com/es/biblia/53-marcos/5' },
+    whatsapp: `*La región de los gerasenos* · Jesús devolvió al hombre a los suyos. Nuestras comunidades pueden ser un lugar donde sea posible volver.`
   }
 ];

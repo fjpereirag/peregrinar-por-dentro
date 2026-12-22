@@ -18,7 +18,7 @@ window.CALENDARIO = [
   {"n": "XIV", "fecha": "2027-01-17", "liturgia": "Domingo II T. O.", "lugar": "Caná", "doc": 8, "leer": "Jn 2,1-11", "id": "cana"},
   {"n": "XV", "fecha": "2027-01-24", "liturgia": "Domingo III T. O.", "lugar": "Betsaida", "doc": 27, "leer": "Mc 8,22-26", "id": "betsaida"},
   {"n": "XVI", "fecha": "2027-01-31", "liturgia": "Domingo IV T. O.", "lugar": "Cafarnaún", "doc": 3, "leer": "Mc 2,1-12", "id": "cafarnaun"},
-  {"n": "XVII", "fecha": "2027-02-07", "liturgia": "Domingo V T. O.", "lugar": "La región de los gerasenos", "doc": 28, "leer": "Mc 5,1-20", "id": ""},
+  {"n": "XVII", "fecha": "2027-02-07", "liturgia": "Domingo V T. O.", "lugar": "La región de los gerasenos", "doc": 28, "leer": "Mc 5,1-20", "id": "gerasenos"},
   {"n": "XVIII", "fecha": "2027-02-14", "liturgia": "Cuaresma I", "lugar": "El desierto de Judea", "doc": 16, "leer": "Mt 4,1-11", "id": ""},
   {"n": "XIX", "fecha": "2027-02-21", "liturgia": "Cuaresma II", "lugar": "El monte Tabor", "doc": 19, "leer": "Mc 9,2-10", "id": ""},
   {"n": "XX", "fecha": "2027-02-28", "liturgia": "Cuaresma III", "lugar": "El pozo de Sicar", "doc": 6, "leer": "Jn 4,5-42", "id": ""},
