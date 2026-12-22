@@ -1113,5 +1113,109 @@ window.LUGARES = [
     ],
     lectura: { cita: 'Marcos 1,9-11. Para ampliar: Romanos 8,14-17', url: 'https://www.ewtn.com/es/biblia/53-marcos/1' },
     whatsapp: `*El Jordán* · En el bautismo de Jesús, una voz lo llama Hijo amado. Tú también puedes empezar por recibir el amor de Dios.`
+  },
+  {
+    id: 'cana',
+    numero: 14,
+    publicar: '2027-01-17',
+    activo: true,
+    nombre: 'Caná',
+    titulo: 'Cuando empieza a faltar la alegría',
+    entradilla: 'Hay momentos en los que seguimos cumpliendo con todo, pero por dentro nos sentimos apagados.',
+    ubicacion: 'Iglesia de las Bodas · Kafr Kanna, Galilea',
+    coord: [32.7466, 35.3389],
+    // entrega 8 del documento «Tierra Santa · 40 entregas»
+    secciones: [
+      {
+        id: 'intro-cana',
+        cita: 'Jn 2,3',
+        parrafos: [
+          'Las cosas continúan. Nos levantamos, atendemos nuestras responsabilidades, hablamos con las personas de siempre.',
+          'Sin embargo, algo ha cambiado. Nos cuesta ilusionarnos. Lo que antes hacíamos con gusto empieza a pesarnos. A veces ni siquiera sabemos explicar por qué.',
+          'El Evangelio de Juan nos lleva a una boda en Caná de Galilea. En medio de la celebración, surge una carencia que amenaza la fiesta: se ha terminado el vino.'
+        ]
+      },
+      {
+        id: 'cana-1',
+        cita: 'Jn 2,1-11',
+        titulo: 'María se da cuenta',
+        parrafos: [
+          'Jesús, su madre y sus discípulos estaban invitados a la boda. Cuando falta el vino, María se lo comunica a Jesús. Después indica a los servidores que hagan lo que él les diga.',
+          'Había allí seis tinajas de piedra destinadas a las purificaciones de los judíos. Jesús pide que las llenen de agua. Más adelante, cuando el encargado del banquete prueba su contenido, el agua se ha convertido en vino.',
+          'Juan presenta este acontecimiento como el comienzo de los signos de Jesús, que manifiesta su gloria y despierta la fe de sus discípulos (Jn 2,1-11).'
+        ]
+      },
+      {
+        id: 'cana-2',
+        cita: 'Jn 2,3',
+        titulo: 'Atender a lo que empieza a faltar',
+        parrafos: [
+          'María percibe una necesidad y la pone ante Jesús.',
+          'Su atención puede inspirar nuestra manera de mirar. A veces, detrás de una respuesta seca hay agotamiento. Detrás de una ausencia repetida, una dificultad que desconocemos. Detrás de quien siempre sonríe, puede haber alguien que necesita hablar.',
+          'También conviene dirigir esa atención hacia nosotros mismos.',
+          '¿Qué está empezando a faltarme? ¿Descanso? ¿Compañía? ¿Tiempo para rezar? ¿Una conversación que llevo aplazando?',
+          'Reconocer una necesidad nos permite empezar a cuidarla.'
+        ]
+      },
+      {
+        id: 'cana-3',
+        cita: 'Jn 2,3-5',
+        titulo: 'Puedes contarle a Dios lo que se está agotando',
+        parrafos: [
+          'Al contemplar Caná, podemos convertir aquella falta de vino en una imagen de nuestras propias carencias.',
+          '«Señor, se me está acabando la paciencia». «Me cuesta encontrar alegría». «Estoy perdiendo las ganas de seguir con esta tarea».',
+          'Estas palabras también pueden ser oración.',
+          'No tenemos que esperar a comprenderlo todo para hablar con Dios. Podemos presentarle lo que sucede y permanecer abiertos a la ayuda que necesitamos recibir.',
+          'La fe nos acompaña también en los días en que no sentimos entusiasmo.'
+        ]
+      },
+      {
+        id: 'cana-4',
+        cita: 'Jn 2,7',
+        titulo: 'Llenar las tinajas',
+        parrafos: [
+          'Los servidores reciben una indicación concreta: llenar de agua las tinajas. Participan en lo que está sucediendo mediante una tarea sencilla.',
+          'Esta escena puede ayudarnos a valorar los pequeños pasos que están a nuestro alcance.',
+          'Quizá hoy podamos descansar un poco más, llamar a alguien, pedir perdón o expresar con claridad una preocupación. Tal vez necesitemos ayuda para afrontar una situación que nos supera.',
+          'Esos gestos no garantizan que todo se resuelva enseguida. Son maneras de cuidar la vida mientras confiamos a Dios lo que no podemos controlar.'
+        ]
+      },
+      {
+        id: 'cana-5',
+        cita: 'Jn 2,9-10',
+        titulo: 'Una alegría que puede volver despacio',
+        parrafos: [
+          'Hay pérdidas y dificultades que requieren tiempo. Nadie debería sentirse culpable por no recuperar pronto la sonrisa.',
+          'La alegría puede reaparecer de forma discreta: en una conversación en la que nos sentimos comprendidos, en una comida compartida, en una tarde que pesa un poco menos.',
+          'Podemos agradecer esos momentos sin exigirnos estar bien a todas horas.',
+          'Y podemos acompañar a quien está triste con paciencia, sin convertir su recuperación en una tarea que deba cumplir para tranquilizarnos.'
+        ]
+      },
+      {
+        id: 'vida-cana',
+        cita: 'Jn 2,5',
+        titulo: 'Llevar Caná a nuestra vida',
+        parrafos: [
+          'Hoy puedes preguntarte con sinceridad: «¿Qué está faltando en mi vida y a quién podría pedir ayuda?».',
+          'Después, lleva esa necesidad a la oración.',
+          'Como María, puedes empezar señalando sencillamente lo que ocurre. Como los servidores, puedes dar el paso concreto que esté en tus manos.'
+        ]
+      }
+    ],
+    guardar: 'También puedes acercarte a Dios cuando te faltan las ganas y la alegría.',
+    oracion: [
+      'Señor Jesús,',
+      'tú conoces lo que empieza a agotarse en mí.',
+      'Ayúdame a reconocer mis necesidades',
+      'y a pedir ayuda con confianza.',
+      'Dame paciencia en los días difíciles',
+      'y atención para descubrir',
+      'los pequeños motivos de alegría.',
+      'Que también yo sepa cuidar',
+      'de quien está perdiendo la ilusión.',
+      'Amén.'
+    ],
+    lectura: { cita: 'Juan 2,1-11', url: 'https://www.ewtn.com/es/biblia/43-juan/2' },
+    whatsapp: `*Caná* · Se acabó el vino y María se dio cuenta. Puedes contarle a Jesús lo que se te está agotando.`
   }
 ];

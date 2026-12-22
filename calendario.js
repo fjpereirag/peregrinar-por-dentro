@@ -15,7 +15,7 @@ window.CALENDARIO = [
   {"n": "XI", "fecha": "2026-12-25", "liturgia": "Navidad (viernes)", "lugar": "Belén", "doc": 11, "leer": "Lc 2,1-20", "id": "belen"},
   {"n": "XII", "fecha": "2027-01-06", "liturgia": "Epifanía (miércoles)", "lugar": "La región de Tiro", "doc": 29, "leer": "Mc 7,24-30", "id": "tiro"},
   {"n": "XIII", "fecha": "2027-01-10", "liturgia": "Bautismo del Señor", "lugar": "El Jordán", "doc": 12, "leer": "Mc 1,9-11", "id": "jordan"},
-  {"n": "XIV", "fecha": "2027-01-17", "liturgia": "Domingo II T. O.", "lugar": "Caná", "doc": 8, "leer": "Jn 2,1-11", "id": ""},
+  {"n": "XIV", "fecha": "2027-01-17", "liturgia": "Domingo II T. O.", "lugar": "Caná", "doc": 8, "leer": "Jn 2,1-11", "id": "cana"},
   {"n": "XV", "fecha": "2027-01-24", "liturgia": "Domingo III T. O.", "lugar": "Betsaida", "doc": 27, "leer": "Mc 8,22-26", "id": ""},
   {"n": "XVI", "fecha": "2027-01-31", "liturgia": "Domingo IV T. O.", "lugar": "Cafarnaún", "doc": 3, "leer": "Mc 2,1-12", "id": ""},
   {"n": "XVII", "fecha": "2027-02-07", "liturgia": "Domingo V T. O.", "lugar": "La región de los gerasenos", "doc": 28, "leer": "Mc 5,1-20", "id": ""},
